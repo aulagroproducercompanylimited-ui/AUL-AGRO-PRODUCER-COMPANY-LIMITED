@@ -1,0 +1,189 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AUL AGRO PRODUCER COMPANY LIMITED - Aul</title>
+  <style>
+    :root{--accent:#b30000;--accent-dark:#8a0000;--muted:#444}
+    body{font-family:Segoe UI, Roboto, "Noto Sans", Arial, sans-serif;margin:0;color:#111}
+    header{background:linear-gradient(90deg,var(--accent),var(--accent-dark));color:#fff;padding:18px}
+    .container{max-width:1000px;margin:18px auto;padding:0 16px}
+    nav{display:flex;align-items:center;gap:12px}
+    nav img.logo{height:72px;border-radius:8px;background:#fff;padding:6px}
+    nav .title{font-size:18px;font-weight:700}
+    nav .sub{font-size:12px;opacity:.95}
+    .hero{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin-top:12px}
+    .hero .left{flex:1;min-width:260px}
+    .hero h1{margin:0;font-size:24px}
+    .hero p{margin:6px 0;color:var(--muted)}
+    .card{background:#fff;border-radius:10px;padding:14px;box-shadow:0 2px 8px rgba(0,0,0,.06);}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+    footer{margin-top:26px;padding:18px 0;color:#fff;background:#222}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent-dark);color:#fff;text-decoration:none}
+    .lang{font-size:14px}
+    .section-title{font-weight:700;margin-bottom:8px}
+    form input, form textarea{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+    .photo-placeholder{height:160px;background:#f6f6f6;border:2px dashed #e1e1e1;display:flex;align-items:center;justify-content:center;color:#999;border-radius:8px}
+    @media (max-width:600px){nav img.logo{height:56px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <!-- Replace logo.png with the uploaded logo file name if different -->
+        <img src="logo.png" alt="AUL AGRO logo" class="logo">
+        <div>
+          <div class="title">AUL AGRO PRODUCER COMPANY LIMITED</div>
+          <div class="sub">At/Po: Aul, Ps: Aul, Dist: Kendrapara, PIN: 754219</div>
+          <div class="sub">Phone: 9937491212 | Email: aulagroproducerscompanylimited@gmail.com</div>
+        </div>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <!-- HERO / Welcome -->
+    <section class="hero">
+      <div class="left card">
+        <h1>Welcome to AUL AGRO PRODUCER COMPANY LIMITED</h1>
+        <p><strong>Established in 2022</strong></p>
+        <p>We are a farmer-producer company working to empower local farmers of Aul and surrounding areas — providing input supply, aggregation, marketing support, training and member services. / ଆମେ Aul ଏବଂ ପାଶ୍ଚାତ୍ୟ ଅଞ୍ଚଳର କୃଷକ ମାନଙ୍କୁ ସଶକ୍ତ କରିବା ପାଇଁ କାର୍ଯ୍ୟ କରୁଛୁ — ବୀଜ, ସାଜାନ, ବଜାରୀକରଣ ଓ ପ୍ରଶିକ୍ଷଣ ସେବା ଦେଇ।</p>
+        <p><a class="btn" href="#contact">Contact Us / ଯୋଗାଯୋଗ</a></p>
+      </div><div style="flex:320px 0 0;min-width:260px">
+    <div class="card">
+      <div class="section-title">Quick Info / ତତ୍କାଳିକ ସୂଚନା</div>
+      <div><strong>Address:</strong> At/Po: Aul, Ps: Aul, Dist: Kendrapara, PIN: 754219</div>
+      <div><strong>Phone:</strong> 9937491212</div>
+      <div><strong>Email:</strong> aulagroproducerscompanylimited@gmail.com</div>
+      <hr>
+      <div class="section-title">Office Hours / କାର୍ଯ୍ୟାଳୟ ସମୟ</div>
+      <div>Mon - Sat: 9:30 AM - 6:00 PM</div>
+    </div>
+  </div>
+</section>
+
+<!-- Navigation Links -->
+<nav style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+  <a href="#about" class="btn">About / ବିଷୟରେ</a>
+  <a href="#activities" class="btn">Activities / କାର୍ଯ୍ୟକଳାପ</a>
+  <a href="#members" class="btn">Member Zone / ସଦସ୍ୟ କ୍ଷେତ୍ର</a>
+  <a href="#contact" class="btn">Contact / ସଂପର୍କ</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about" style="margin-top:18px">
+  <div class="card">
+    <div class="section-title">About Us / ଆମ ବିଷୟରେ</div>
+    <p><strong>English:</strong> AUL AGRO PRODUCER COMPANY LIMITED is a registered farmer-producer company formed to strengthen the local agriculture value chain. Our objectives include collective procurement of inputs, aggregation of produce, value-addition, market linkages and capacity building of members.</p>
+    <p><strong>Odia / ଓଡ଼ିଆ:</strong> AUL AGRO PRODUCER COMPANY LIMITED ଏକ ନ୍ୟାୟାନୁସାରୀ ଭାବରେ ନିଯୁକ୍ତ ଫାର୍ମର୍-ପ୍ରୋଡ୍ୟୁସର୍ କମ୍ପାନୀ ଯାହା ଅଞ୍ଚଳୀୟ କୃଷି ମୂଲ୍ୟଶୃଙ୍ଖଳାକୁ ମଜବୁତ କରିବା ପାଇଁ ଗଠିତ। ଆମର ଲକ୍ଷ୍ୟରେ ସାଧାରଣତଃ ସଂଯୁକ୍ତ ବିନିୟୋଗ, ପ୍ରତିଷ୍ଠାନ, ମୂଲ୍ୟବୃଦ୍ଧି ଓ ସଦସ୍ୟଙ୍କର କ୍ଷମତାବାନ୍ଧନ ଅନ୍ତର୍ଭୁକ୍ତ ଅଛି।</p>
+
+    <div style="margin-top:10px">
+      <div class="section-title">Board of Directors / ବୋର୍ଡ ଅଫ୍ ଡିରେକ୍ଟର୍ସ</div>
+      <div class="grid">
+        <div class="card">
+          <div style="font-weight:700">Chairperson / ଅଧ୍ୟକ୍ଷ</div>
+          <div>— Name placeholder —</div>
+          <div class="photo-placeholder">Upload photo here</div>
+        </div>
+        <div class="card">
+          <div style="font-weight:700">Managing Director / ପ୍ରବନ୍ଧକ ନିଦେଶକ</div>
+          <div>— Name placeholder —</div>
+          <div class="photo-placeholder">Upload photo here</div>
+        </div>
+        <div class="card">
+          <div style="font-weight:700">Treasurer / ଟ୍ରେଜରର</div>
+          <div>— Name placeholder —</div>
+          <div class="photo-placeholder">Upload photo here</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities" style="margin-top:18px">
+  <div class="card">
+    <div class="section-title">Our Activities / ଆମ କାର୍ଯ୍ୟକଳାପ</div>
+    <ul>
+      <li><strong>Collective input procurement / ସଂଯୁକ୍ତ ବିନିୟୋଗ କ୍ରୟ:</strong> Farmers get quality seeds, fertilizer and agri-inputs at better prices.</li>
+      <li><strong>Aggregation & Marketing / ଏଗ୍ରେଗେସନ୍ ଏବଂ ବଜାରୀକରଣ:</strong> Aggregating harvest for better market access and prices.</li>
+      <li><strong>Value addition / ମୂଲ୍ୟ ଯୋଗ:</strong> Processing & packaging to increase returns for members.</li>
+      <li><strong>Training & Capacity Building / ପ୍ରଶିକ୍ଷଣ:</strong> Regular farmer training on best practices and sustainable farming.</li>
+      <li><strong>Linkage to Schemes / ସରକାରୀ ଯୋଜନା ସହ ସଂଯୋଗ:</strong> Helping members access subsidy and government schemes.</li>
+    </ul>
+
+    <div style="margin-top:12px">
+      <div class="section-title">Gallery / ଗ୍ୟାଲେରୀ</div>
+      <div class="grid">
+        <div class="photo-placeholder">Image placeholder 1</div>
+        <div class="photo-placeholder">Image placeholder 2</div>
+        <div class="photo-placeholder">Image placeholder 3</div>
+        <div class="photo-placeholder">Image placeholder 4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBER ZONE -->
+<section id="members" style="margin-top:18px">
+  <div class="card">
+    <div class="section-title">Member Zone / ସଦସ୍ୟ କ୍ଷେତ୍ର</div>
+    <h3>How to Join / କିପରି ଯୋଗ ଦେବେ</h3>
+    <ol>
+      <li>Collect membership form from our office or download from this site.</li>
+      <li>Submit basic documents: ID proof, land or cultivation proof, 2 photos.</li>
+      <li>Pay the one-time joining fee (amount to be decided by the board).</li>
+    </ol>
+
+    <h3>Member Benefits / ସଦସ୍ୟ ଲାଭ</h3>
+    <ul>
+      <li>Access to collective procurement and lower input costs.</li>
+      <li>Priority in aggregation and sale to bulk buyers.</li>
+      <li>Free or subsidized training programmes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="margin-top:18px">
+  <div class="card">
+    <div class="section-title">Contact Us / ସଂପର୍କ</div>
+    <div class="grid">
+      <div>
+        <h4>Office / କାର୍ଯ୍ୟାଳୟ</h4>
+        <p>At/Po: Aul, Ps: Aul, Dist: Kendrapara, PIN: 754219</p>
+        <p>Phone: <a href="tel:+919937491212">9937491212</a></p>
+        <p>Email: <a href="mailto:aulagroproducerscompanylimited@gmail.com">aulagroproducerscompanylimited@gmail.com</a></p>
+      </div>
+
+      <div>
+        <h4>Send us a message / ଆମକୁ ମେସେଜ୍ ପଠାନ୍ତୁ</h4>
+        <!-- Note: To make this form work you can connect via Google Forms or your hosting platform's email handler -->
+        <form onsubmit="alert('To make this form work, follow the instructions in README: replace with Google Forms or server endpoint.');return false;">
+          <label>Name / ନାମ</label>
+          <input type="text" name="name" required>
+          <label>Phone / ଫୋନ୍</label>
+          <input type="text" name="phone">
+          <label>Email / ଇମେଲ୍</label>
+          <input type="email" name="email">
+          <label>Message / ସନ୍ଦେଶ</label>
+          <textarea rows="4" name="message"></textarea>
+          <div style="margin-top:8px"><button class="btn" type="submit">Send / ପଠାନ୍ତୁ</button></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center">
+      <div>© AUL AGRO PRODUCER COMPANY LIMITED — Established 2022</div>
+      <div>Designed for Aul, Kendrapara | Email: aulagroproducerscompanylimited@gmail.com</div>
+    </div>
+  </div>
+</footer>
+
+  </main></body>
+</html>
